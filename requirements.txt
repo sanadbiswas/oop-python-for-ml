@@ -1,0 +1,7 @@
+jupyter
+numpy
+pandas
+scikit-learn
+pydantic>=2
+pytest
+torch
